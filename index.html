@@ -849,7 +849,7 @@
   <header class="home-header">
     <div class="brand">
       <span class="brand-badge">SAT</span>
-      <span>Bluebook Practice Portal</span>
+      <span>Bluebook Practice · <strong>Tutor tlinh</strong></span>
     </div>
     <button class="btn-ghost" onclick="openAdminLogin()">Admin Portal</button>
   </header>
@@ -872,7 +872,7 @@
       </div>
     </div>
 
-    <div class="sets-grid" id="sets-grid"></div>
+    <p style="text-align:center;margin-top:32px;font-size:14px;color:#64748b;">Practice tests by <strong style="color:#0f172a;">Tutor tlinh</strong></p>
   </main>
 </div>
 
@@ -926,7 +926,7 @@
 
   <div class="bb-dash-line"></div>
   <footer class="bb-bottombar">
-    <div class="bb-student-name" id="exam-student-label">Student</div>
+    <div class="bb-student-name"><span id="exam-student-label">Student</span> <span style="font-weight:500;color:#64748b;font-size:12px;">· Tutor tlinh</span></div>
 
     <button class="bb-nav-pill" onclick="toggleNavigator()">
       <span id="nav-pill-text">Question 1 of 10</span>
@@ -1034,7 +1034,7 @@
       Theo quy định của lớp, hệ thống chỉ hiển thị tổng điểm — đáp án và giải thích đã được ẩn.
     </div>
 
-    <button class="btn-primary" onclick="goHome()">Về trang chọn Set</button>
+    <p style="margin-top:18px;font-size:13px;color:#64748b;">Biên soạn &amp; hướng dẫn: <strong>Tutor tlinh</strong></p>
   </div>
 </div>
 
@@ -1157,7 +1157,7 @@ const ADMIN_PASS_KEY = "sat_bb_admin_pw";
 const DEFAULT_ADMIN_PW = "admin123";
 const RESULTS_KEY = "sat_bb_results_v1";
 const WEBHOOK_KEY = "sat_bb_webhook_url";
-const DEFAULT_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwTIdaVDkFJ51paz_XckcYqcIZTqWZ6Jye7wjHw3D_Imrk5JFu0GaOv68wlHnAnuVCX/exec"; // Admin can paste Google Apps Script URL here or via UI
+const DEFAULT_WEBHOOK_URL = ""; // Admin can paste Google Apps Script URL here or via UI
 
 const B = '<span class="bb-blank"></span>';
 const DEFAULT_PROMPT = "Which choice completes the text with the most logical and precise word, phrase, or punctuation?";
